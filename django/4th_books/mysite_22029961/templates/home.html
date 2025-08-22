@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h2>KIM HYEONSOO Django Applications</h2>
+    <ul>
+        {% for appname in app_list %}
+            <li><a href="{% url 'books:book_list' %}">Books</a></li>
+        {% endfor %}
+    </ul>
+{% endblock content %}

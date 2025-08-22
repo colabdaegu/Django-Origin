@@ -1,0 +1,7 @@
+python manage.py runserver
+
+bookmark
+
+
+
+
